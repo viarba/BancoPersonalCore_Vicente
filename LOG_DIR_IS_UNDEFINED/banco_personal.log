@@ -1,0 +1,1040 @@
+2026-06-01 16:11:41 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:12:05 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:28:20 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:35:31 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:39:44 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:43:36 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:49:42 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:50:40 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:51:36 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 16:54:14 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:02:32 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:11:05 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:15:46 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:17:07 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:21:10 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:38:15 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 17:42:23 [main] ERROR handler.ErrorHandler - Error crítico inesperado detectado
+java.lang.NullPointerException: Cannot invoke "dao.UsuarioDAO.buscarPorUsername(String)" because "this.usuarioDao" is null
+	at services.GestorAutentificador.Autenticar(GestorAutentificador.java:39)
+	at controller.ControladorBanco.validarLogin(ControladorBanco.java:38)
+	at vista.VistaConsola.mostrarLogin(VistaConsola.java:64)
+	at vista.VistaConsola.iniciar(VistaConsola.java:33)
+	at lanzador.Main.main(Main.java:53)
+2026-06-01 18:55:41 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 18:55:41 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@77128536
+2026-06-01 18:55:41 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
+2026-06-01 18:57:19 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 18:57:19 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@77128536
+2026-06-01 18:57:19 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
+2026-06-01 18:58:12 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 18:58:12 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@2c104774
+2026-06-01 18:58:12 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
+2026-06-01 19:00:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 19:00:08 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@77128536
+2026-06-01 19:00:08 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
+2026-06-01 19:07:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 19:07:01 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@77128536
+2026-06-01 19:07:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
+2026-06-01 19:09:11 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Starting...
+2026-06-01 19:09:11 [main] INFO  com.zaxxer.hikari.pool.HikariPool - BancoPersonal-Pool - Added connection com.mysql.cj.jdbc.ConnectionImpl@77128536
+2026-06-01 19:09:11 [main] INFO  com.zaxxer.hikari.HikariDataSource - BancoPersonal-Pool - Start completed.
